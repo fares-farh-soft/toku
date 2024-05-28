@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:toku/models/number.dart';
+import 'package:toku/models/number_model.dart';
 import 'package:audioplayers/audioplayers.dart';
+import 'package:toku/models/phrasesnumber_model.dart';
 import 'package:toku/screens/Phrases.dart';
 
 class ItemPhrases extends StatelessWidget {

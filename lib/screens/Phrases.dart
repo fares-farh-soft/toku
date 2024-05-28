@@ -1,55 +1,57 @@
 import 'package:flutter/material.dart';
 import 'package:toku/components/itemphrases..dart';
-import 'package:toku/models/number.dart';
+import 'package:toku/core/assets_manager.dart';
+import 'package:toku/core/text_manager.dart';
+import 'package:toku/models/number_model.dart';
+import 'package:toku/models/phrasesnumber_model.dart';
 
 class phrases extends StatelessWidget {
   phrases({super.key});
 
   List<phrasesnumber> phrasesMod = [
     phrasesnumber(
-      sound: "sounds/phrases/are_you_coming.wav",
-      jpnName: "Kōdoku o wasurenaide kudasai",
-      engName: "Dont Forget To Subscribe",
+        sound: AssetsManager.are_you_coming,
+        jpnName: TextManager.kudasai,
+        engName: TextManager.Kdokuowasurenaidekudasai),
+    phrasesnumber(
+      sound: AssetsManager.dont_forget_to_subscribe,
+      jpnName: TextManager.Wasurezu,
+      engName: TextManager.DontForgetToSubscribe,
     ),
     phrasesnumber(
-      sound: "sounds/phrases/dont_forget_to_subscribe.wav",
-      jpnName: "Wasurezu ni kōdoku shite kudasai",
-      engName: "Dont Forget To Subscribe",
+      sound: AssetsManager.how_are_you_feeling,
+      jpnName: TextManager.kibun,
+      engName: TextManager.HowAreYouFeeling,
     ),
     phrasesnumber(
-      sound: "sounds/phrases/how_are_you_feeling.wav",
-      jpnName: "Go kibun wa ikagadesu ka",
-      engName: "How Are You Feeling",
+      sound: AssetsManager.i_love_anime,
+      jpnName: TextManager.Watashi,
+      engName: TextManager.ILoveAnime,
     ),
     phrasesnumber(
-      sound: "sounds/phrases/i_love_anime.wav",
-      jpnName: "Watashi wa anime ga daisukidesu",
-      engName: "I Love Anime",
+      sound: AssetsManager.i_love_programming,
+      jpnName: TextManager.Puroguramingu,
+      engName: TextManager.ILoveProgramming,
     ),
     phrasesnumber(
-      sound: "sounds/phrases/i_love_programming.wav",
-      jpnName: "Puroguramingu ga daisuki",
-      engName: "I Love Programming",
+      sound: AssetsManager.programming_is_easy,
+      jpnName: TextManager.Puroguramingu,
+      engName: TextManager.ProgrammingIsEasy,
     ),
     phrasesnumber(
-      sound: "sounds/phrases/programming_is_easy.wav",
-      jpnName: "Puroguramingu wa kantandesu",
-      engName: "Programming Is Easy",
+      sound: AssetsManager.what_is_your_name,
+      jpnName: TextManager.Anata,
+      engName: TextManager.WhatIsYourName,
     ),
     phrasesnumber(
-      sound: "sounds/phrases/what_is_your_name.wav",
-      jpnName: "Anata no namae wa nandesuka",
-      engName: "What Is Your Name",
+      sound: AssetsManager.where_are_you_going,
+      jpnName: TextManager.Doko,
+      engName: TextManager.WhereAreYouGoing,
     ),
     phrasesnumber(
-      sound: "sounds/phrases/where_are_you_going.wav",
-      jpnName: "Doko ni iku no",
-      engName: "Where Are You Going",
-    ),
-    phrasesnumber(
-      sound: "sounds/phrases/yes_im_coming.wav",
-      jpnName: "Hai kimasu",
-      engName: "Yes Im Coming",
+      sound: AssetsManager.yes_im_coming,
+      jpnName: TextManager.Hai,
+      engName: TextManager.YesImComing,
     ),
   ];
 
@@ -63,7 +65,7 @@ class phrases extends StatelessWidget {
           title: Container(
             alignment: Alignment.center,
             child: Text(
-              "Phrases",
+              TextManager.phrases,
               style: TextStyle(fontSize: 28),
             ),
           ),

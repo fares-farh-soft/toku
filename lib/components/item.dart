@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:toku/models/number.dart';
+import 'package:toku/models/number_model.dart';
 import 'package:audioplayers/audioplayers.dart';
 
 class Item extends StatelessWidget {

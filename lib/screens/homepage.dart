@@ -1,6 +1,6 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:toku/components/category.dart';
+import 'package:toku/core/text_manager.dart';
 import 'package:toku/screens/Phrases.dart';
 import 'package:toku/screens/color.dart';
 import 'package:toku/screens/famliy.dart';
@@ -17,18 +17,18 @@ class HomePage extends StatelessWidget {
         elevation: 0,
         title: Container(
           alignment: Alignment.center,
-          child: Text(
-            "ToKu",
+          child: const Text(
+            TextManager.ToKu,
             style: TextStyle(fontSize: 28),
           ),
         ),
       ),
       body: Column(
         children: [
-          Image(image: AssetImage("assets/images/home/unnamed.jpg")),
+          const Image(image: AssetImage("assets/images/home/unnamed.jpg")),
           category(
-            text: "Numbers",
-            color: Color.fromARGB(255, 224, 176, 32),
+            text: TextManager.number,
+            color: const Color.fromARGB(255, 224, 176, 32),
             ontap: () {
               Navigator.push(context,
                   MaterialPageRoute(builder: (BuildContext Context) {
@@ -47,7 +47,7 @@ class HomePage extends StatelessWidget {
                 ),
               );
             },
-            text: "Family Member",
+            text: TextManager.famliy,
             color: Colors.green,
           ),
           category(
@@ -61,7 +61,7 @@ class HomePage extends StatelessWidget {
                 ),
               );
             },
-            text: "Colors",
+            text: TextManager.color,
             color: Color.fromARGB(255, 192, 138, 81),
           ),
           category(
@@ -75,7 +75,7 @@ class HomePage extends StatelessWidget {
                 ),
               );
             },
-            text: "Phrases",
+            text: TextManager.phrases,
             color: Color.fromARGB(255, 65, 90, 165),
           ),
         ],

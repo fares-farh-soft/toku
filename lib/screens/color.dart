@@ -1,57 +1,58 @@
 import 'package:flutter/material.dart';
 import 'package:toku/components/item.dart';
-import 'package:toku/models/number.dart';
+import 'package:toku/core/assets_manager.dart';
+import 'package:toku/core/text_manager.dart';
+import 'package:toku/models/number_model.dart';
 
 class Colorpage extends StatelessWidget {
   Colorpage({super.key});
   List<Number> colors = [
     Number(
-      sounds: "sounds/colors/black.wav",
-      image: "assets/images/colors/color_black.png",
-      jpName: "Kuro",
-      enName: "black",
+      sounds: AssetsManager.black,
+      image: AssetsManager.color_black,
+      jpName: TextManager.Kuro,
+      enName: TextManager.black,
     ),
     Number(
-      sounds: "sounds/colors/brown.wav",
-      image: "assets/images/colors/color_brown.png",
-      jpName: "Chairo",
-      enName: "brown",
+      sounds: AssetsManager.brown,
+      image: AssetsManager.color_brown,
+      jpName: TextManager.Chairo,
+      enName: TextManager.brown,
     ),
     Number(
-      sounds: "sounds/colors/dusty yellow.wav",
-      image: "assets/images/colors/color_dusty_yellow.png",
-      jpName: "Dasutiierō",
-      enName: "dusty yellow",
+      sounds: AssetsManager.dusty_yellow,
+      image: AssetsManager.color_dusty_yellow,
+      jpName: TextManager.Dasutiiero,
+      enName: TextManager.dusty_yellow,
     ),
     Number(
-      sounds: "sounds/colors/gray.wav",
-      image: "assets/images/colors/color_gray.png",
-      jpName: "Gurē",
-      enName: "gray",
+      sounds: AssetsManager.gray,
+      image: AssetsManager.color_gray,
+      jpName: TextManager.Gure,
+      enName: TextManager.gray,
     ),
     Number(
-      sounds: "sounds/colors/green.wav",
-      image: "assets/images/colors/color_green.png",
-      jpName: "Hahaoya",
-      enName: "mother",
+      sounds: AssetsManager.green,
+      image: AssetsManager.color_green,
+      jpName: TextManager.Hahaoy,
+      enName: TextManager.mother,
     ),
     Number(
-      sounds: "sounds/colors/red.wav",
-      image: "assets/images/colors/color_red.png",
-      jpName: "Aka",
-      enName: "red",
+        sounds: AssetsManager.red,
+        image: AssetsManager.color_red,
+        jpName: TextManager.Aka,
+        enName: TextManager.red),
+    Number(
+      sounds: AssetsManager.white,
+      image: AssetsManager.color_white,
+      jpName: TextManager.Shiro,
+      enName: TextManager.white,
     ),
     Number(
-      sounds: "sounds/colors/white.wav",
-      image: "assets/images/colors/color_white.png",
-      jpName: "Shiro",
-      enName: "white",
-    ),
-    Number(
-      sounds: "sounds/colors/yellow.wav",
-      image: "assets/images/colors/yellow.png",
-      jpName: "Kiiro",
-      enName: "yellow",
+      sounds: AssetsManager.yellow,
+      image: AssetsManager.color_yellow,
+      jpName: TextManager.Kiiro,
+      enName: TextManager.yellow,
     ),
   ];
   @override
@@ -59,13 +60,13 @@ class Colorpage extends StatelessWidget {
     return Scaffold(
         appBar: AppBar(
           automaticallyImplyLeading: false,
-          backgroundColor: Color.fromARGB(255, 192, 138, 81),
+          backgroundColor: const Color.fromARGB(255, 192, 138, 81),
           elevation: 0,
           title: Container(
             alignment: Alignment.center,
-            child: Text(
-              "Color",
-              style: TextStyle(fontSize: 28),
+            child: const Text(
+              TextManager.color,
+              style: const TextStyle(fontSize: 28),
             ),
           ),
         ),
@@ -74,7 +75,7 @@ class Colorpage extends StatelessWidget {
           itemBuilder: (Context, num) {
             return Item(
               number: colors[num],
-              color: Color.fromARGB(255, 192, 138, 81),
+              color: const Color.fromARGB(255, 192, 138, 81),
             );
           },
         ));

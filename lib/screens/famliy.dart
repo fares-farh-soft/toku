@@ -1,69 +1,70 @@
 import 'package:flutter/material.dart';
 import 'package:toku/components/item.dart';
-import 'package:toku/models/number.dart';
+import 'package:toku/core/assets_manager.dart';
+import 'package:toku/core/text_manager.dart';
+import 'package:toku/models/number_model.dart';
 
 class Famliy extends StatelessWidget {
   Famliy({super.key});
   List<Number> famliy = [
     Number(
-      sounds: "sounds/family_members/father.wav",
-      image: "assets/images/family_members/family_father.png",
-      jpName: "Chichioya",
-      enName: "Father",
+      sounds: AssetsManager.father_sounds,
+      image: AssetsManager.familyfather,
+      jpName: TextManager.Chichioya,
+      enName: TextManager.Father,
     ),
     Number(
-      sounds: "sounds/family_members/daughter.wav",
-      image: "assets/images/family_members/family_daughter.png",
-      jpName: "Musume",
-      enName: "Daughter",
+      sounds: AssetsManager.daughter_sounds,
+      image: AssetsManager.familydaughter,
+      jpName: TextManager.Musume,
+      enName: TextManager.Daughter,
     ),
     Number(
-      sounds: "sounds/family_members/grand father.wav",
-      image: "assets/images/family_members/family_grandfather.png",
-      jpName: "Ojisan",
-      enName: "Grand father",
+      sounds: AssetsManager.grandfather_sounds,
+      image: AssetsManager.familygrandfather,
+      jpName: TextManager.Ojisan,
+      enName: TextManager.Grandfather,
     ),
     Number(
-      sounds: "sounds/family_members/grand mother.wav",
-      image: "assets/images/family_members/family_grandmother.png",
-      jpName: "Sobo",
-      enName: "Grand mother",
+      sounds: AssetsManager.grandmother_sounds,
+      image: AssetsManager.familygrandmother,
+      jpName: TextManager.Sobo,
+      enName: TextManager.Grandmother,
     ),
     Number(
-      sounds: "sounds/family_members/mother.wav",
-      image: "assets/images/family_members/family_mother.png",
-      jpName: "Hahaoya",
-      enName: "Mother",
+      sounds: AssetsManager.mother_sounds,
+      image: AssetsManager.familymother,
+      jpName: TextManager.Hahaoya,
+      enName: TextManager.Mother,
     ),
     Number(
-      sounds: "sounds/family_members/older bother.wav",
-      image: "assets/images/family_members/family_older_brother.png",
-      jpName: "Nisan",
-      enName: "Older bother",
+      sounds: AssetsManager.olderbother_sounds,
+      image: AssetsManager.familyolderbrother,
+      jpName: TextManager.Nisan,
+      enName: TextManager.Olderbother,
     ),
     Number(
-      sounds: "sounds/family_members/older sister.wav",
-      image: "assets/images/family_members/family_older_sister.png",
-      jpName: "Ane",
-      enName: "Older sister",
+        sounds: AssetsManager.oldersister_sounds,
+        image: AssetsManager.familyoldersister,
+        jpName: TextManager.Ane,
+        enName: TextManager.Oldersister),
+    Number(
+      sounds: AssetsManager.son_sounds,
+      image: AssetsManager.familyson,
+      jpName: TextManager.Musuko,
+      enName: TextManager.Son,
     ),
     Number(
-      sounds: "sounds/family_members/son.wav",
-      image: "assets/images/family_members/family_son.png",
-      jpName: "Musuko",
-      enName: "Son",
+      sounds: AssetsManager.youngerbrohter_sounds,
+      image: AssetsManager.familyyoungerbrother,
+      jpName: TextManager.Ototo,
+      enName: TextManager.Youngerbrohter,
     ),
     Number(
-      sounds: "sounds/family_members/younger brohter.wav",
-      image: "assets/images/family_members/family_younger_brother.png",
-      jpName: "Otōto",
-      enName: "Younger brohter",
-    ),
-    Number(
-      sounds: "sounds/family_members/younger sister.wav",
-      image: "assets/images/family_members/family_younger_sister.png",
-      jpName: "Imōto",
-      enName: "younger sister",
+      sounds: AssetsManager.youngersister_sounds,
+      image: AssetsManager.familyyoungersister,
+      jpName: TextManager.Imoto,
+      enName: TextManager.youngersister,
     ),
   ];
   @override
@@ -76,7 +77,7 @@ class Famliy extends StatelessWidget {
           title: Container(
             alignment: Alignment.center,
             child: Text(
-              "Family Member",
+              TextManager.famliy,
               style: TextStyle(fontSize: 28),
             ),
           ),

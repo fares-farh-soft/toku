@@ -1,70 +1,72 @@
 import 'package:flutter/material.dart';
 import 'package:toku/components/item.dart';
-import 'package:toku/models/number.dart';
+import 'package:toku/core/assets_manager.dart';
+import 'package:toku/core/text_manager.dart';
+import 'package:toku/models/number_model.dart';
 
 class Numpers extends StatelessWidget {
   Numpers({super.key});
 
   List<Number> numbers = [
     Number(
-      sounds: "sounds/numbers/number_one_sound.mp3",
-      image: "assets/images/numbers/number_one.png",
-      jpName: "Ichi",
-      enName: "One",
+      sounds: AssetsManager.one_sounds,
+      image: AssetsManager.one,
+      jpName: TextManager.one_jp,
+      enName: TextManager.one,
     ),
     Number(
-      sounds: "sounds/numbers/number_two_sound.mp3",
-      image: "assets/images/numbers/number_two.png",
-      jpName: "Ni",
-      enName: "Two",
+      sounds: AssetsManager.tow_sounds,
+      image: AssetsManager.tow,
+      jpName: TextManager.tow_jp,
+      enName: TextManager.tow,
     ),
     Number(
-      sounds: "sounds/numbers/number_three_sound.mp3",
-      image: "assets/images/numbers/number_three.png",
-      jpName: "San",
-      enName: "Three",
+      sounds: AssetsManager.three_sounds,
+      image: AssetsManager.three,
+      jpName: TextManager.three_jp,
+      enName: TextManager.three,
     ),
     Number(
-      sounds: "sounds/numbers/number_four_sound.mp3",
-      image: "assets/images/numbers/number_four.png",
-      jpName: "Shi",
-      enName: "Four",
+      sounds: AssetsManager.four_sounds,
+      image: AssetsManager.four,
+      jpName: TextManager.four_jp,
+      enName: TextManager.four,
     ),
     Number(
-      sounds: "sounds/numbers/number_five_sound.mp3",
-      image: "assets/images/numbers/number_five.png",
-      jpName: "Go",
-      enName: "Five",
+      sounds: AssetsManager.five_sounds,
+      image: AssetsManager.five,
+      jpName: TextManager.five_jp,
+      enName: TextManager.five,
     ),
     Number(
-      sounds: "sounds/numbers/number_six_sound.mp3",
-      image: "assets/images/numbers/number_six.png",
-      jpName: "Roku",
-      enName: "Six",
+      sounds: AssetsManager.six_sounds,
+      image: AssetsManager.six,
+      jpName: TextManager.six_jp,
+      enName: TextManager.six,
     ),
     Number(
-      sounds: "sounds/numbers/number_seven_sound.mp3",
-      image: "assets/images/numbers/number_seven.png",
-      jpName: "Sebun",
-      enName: "Seven",
+      sounds: AssetsManager.seven_sounds,
+      image: AssetsManager.seven,
+      jpName: TextManager.seven_jp,
+      enName: TextManager.seven,
     ),
     Number(
-      sounds: "sounds/numbers/number_eight_sound.mp3",
-      image: "assets/images/numbers/number_eight.png",
-      jpName: "Hachi",
-      enName: "Eight",
+      sounds: AssetsManager.eight_sounds,
+      image: AssetsManager.eight,
+      jpName: TextManager.eight_jp,
+      enName: TextManager.eight,
     ),
     Number(
-      sounds: "sounds/numbers/number_nine_sound.mp3",
-      image: "assets/images/numbers/number_nine.png",
-      jpName: "Kyū",
-      enName: "Nine",
+      sounds: AssetsManager.nine_sounds,
+      image: AssetsManager.nine,
+      jpName: TextManager.nine_jp,
+      enName: TextManager.nine,
     ),
     Number(
-      sounds: "sounds/numbers/number_ten_sound.mp3",
-      image: "assets/images/numbers/number_ten.png",
-      jpName: "Jū",
-      enName: "Ten",
+      sounds: AssetsManager.ten_sounds,
+      image: AssetsManager.ten,
+      jpName: TextManager.ten_jp,
+      enName: TextManager.ten,
     ),
   ];
   @override
@@ -77,7 +79,7 @@ class Numpers extends StatelessWidget {
         title: Container(
           alignment: Alignment.center,
           child: Text(
-            "Numbers",
+            TextManager.number,
             style: TextStyle(fontSize: 28),
           ),
         ),
